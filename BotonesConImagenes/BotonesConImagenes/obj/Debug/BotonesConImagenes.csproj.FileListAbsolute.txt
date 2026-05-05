@@ -1,0 +1,10 @@
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\bin\Debug\BotonesConImagenes.exe.config
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\bin\Debug\BotonesConImagenes.exe
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\bin\Debug\BotonesConImagenes.pdb
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.csproj.AssemblyReference.cache
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.Form1.resources
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.Properties.Resources.resources
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.csproj.GenerateResource.cache
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.csproj.CoreCompileInputs.cache
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.exe
+C:\Users\Gisselle\Documents\ITEC 2026\BotonesConImagenes\BotonesConImagenes\obj\Debug\BotonesConImagenes.pdb
